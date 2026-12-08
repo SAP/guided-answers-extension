@@ -1,11 +1,6 @@
 
 ### Associated user stories 
 [#60](https://github.com/SAP/guided-answers-extension/issues/60),
-[#89](https://github.wdf.sap.corp/ux-engineering/tools-suite/issues/89),
-[#90](https://github.wdf.sap.corp/ux-engineering/tools-suite/issues/90),
-[#91](https://github.wdf.sap.corp/ux-engineering/tools-suite/issues/91),
-[#143](https://github.wdf.sap.corp/ux-engineering/tools-suite/issues/143),
-[#164](https://github.wdf.sap.corp/ux-engineering/tools-suite/issues/164)
 [#199](https://github.com/SAP/guided-answers-extension/issues/199),
 [#39](https://github.com/SAP/guided-answers-extension/issues/39),
 [#40](https://github.com/SAP/guided-answers-extension/issues/40),
